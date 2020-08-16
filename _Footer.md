@@ -1,4 +1,2 @@
-
-***
-
-*FilamentExtruder* | Tobias Freytag, Anton Neike, Max Sahlke, Lukas Wiesehan
+**FilamentExtruder**
+Entwickelt von Tobias Freytag, Anton Neike, Max Sahlke, Lukas Wiesehan.
