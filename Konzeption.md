@@ -22,11 +22,15 @@ Die zwei wesentlichen Grundfunktionen der Anlage sind die Extrusion von PLA-Kuns
 
 ### Sicherheit
 
+Um eine ausreichende elektrische Sicherheit zu gewährleisten sollen alle Bauteile mit offenen Kontakten, besonders aber Bauteile mit Netzspannung von `230 V~`, in einem Gehäuse untergebracht sein. Zudem muss einen Netzschalter geben, der das System spannungslos schaltet. Bauteile des Extruders, die frei zugänglich und heiß sind, müssen entsprechend gekennzeichnet werden.
+
 ### Nutzerfreundlichkeit
+
+### Sonstiges
 
 ## Anforderungsliste
 
-Nachfolgend werden die nun definierten Anforderungen der Übersicht halber tabellarisch dargestellt. Die Spalte *Typ* enthält dabei die Unterscheidung zwischen *W = Wunsch* und *F = Forderung*.
+Nachfolgend werden die oben definierten Anforderungen der Übersicht halber tabellarisch dargestellt. Die Spalte *Typ* enthält dabei die Unterscheidung zwischen *W = Wunsch* und *F = Forderung*.
 
 ###### Anforderungsliste
 | ID | Kategorie | Beschreibung | Typ | Quantifizierung |
@@ -34,7 +38,9 @@ Nachfolgend werden die nun definierten Anforderungen der Übersicht halber tabel
 | 010 | Funktionalität | Extrusion von PLA-Granulat | F | Granulat bis `d = 5 mm` |
 | 020 | Funktionalität | Automatische Wicklung des Filaments | F | Rolle mit `D = 200 mm` und `b = 70 mm` |
 | 030 | Funktionalität | Einstellungsmöglichkeit für Prozessparameter | F | - |
-
+| 040 | Sicherheit | Einhausung elektrischer Bauteile | F | - |
+| 050 | Sicherheit | Netzschalter zum Trennen des Systems vom `230 V~`-Netz | F | - |
+| 060 | Sicherheit | Kennzeichnung heißer Bauteile | F | - |
 
 
 
