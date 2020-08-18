@@ -26,9 +26,12 @@ Die zwei wesentlichen Grundfunktionen der Anlage sind die Extrusion von PLA-Kuns
 
 ## Anforderungsliste
 
+Nachfolgend werden die nun definierten Anforderungen der Übersicht halber tabellarisch dargestellt. Die Spalte *Typ* enthält dabei die Unterscheidung zwischen *W = Wunsch* und *F = Forderung*.
+
 ###### Anforderungsliste
 | ID | Kategorie | Beschreibung | Typ | Soll |
 |---|---|---|---|---|
-
+| 010 | Funktionalität | Extrusion von PLA-Granulat | F | bis `d = 5 mm` |
+| 020 | Funktionalität | Automatische Wicklung des Filaments | F | |
 
 
