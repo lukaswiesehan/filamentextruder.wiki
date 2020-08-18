@@ -1,6 +1,6 @@
 *Bachelorprojekt im Studiengang Mechatronik an der HAW Hamburg. Entwicklung und Aufbau eines Filament-Extruders mit Aufspulanlage.*
 
-![Rendering](https://github.com/lukaswiesehan/filamentextruder/blob/master/rendering.png?raw=true)
+<p align=center><img alt="Rendering" src="https://github.com/lukaswiesehan/filamentextruder/blob/master/rendering.png?raw=true" width=500></p>
 
 Im Rahmen des Bachelorprojekts im 5. Semester des Bachelorstudiengangs Mechatronik an der HAW Hamburg soll eine Anlage konstruiert und realisiert werden, die aus Kunststoffgranulat 3D-Druck Filament extrudiert und dieses auf entsprechende Rollen aufspult. Übergeordnetes Ziel ist es, Prototypen oder fehlgeschlagene Druckteile zu schreddern, um sie erneut zu Filament zu extrudieren und dieses erneut zu verwenden. Da sowohl die Qualität des Kunststoffs, als auch die Verarbeitbarkeit unter häufigem Aufschmelzen leiden, soll das mit der Anlage hergestellte Filament lediglich für den Druck von Prototypen verwendet werden.
 
