@@ -2,7 +2,7 @@
 
 Der Ursprung dieser Arbeit ist die Tatsache, dass in 3D-Druck-Werkstätten viel Kunststoff entsorgt wird, z.B. in Form von nicht mehr benötigten Prototypen oder Fehldrucken. Aus dem Gedanken, diesen Sachverhalt zu ändern, entstand die Idee, eine Anlage zu entwickeln und aufzubauen, die Kunststoffteile schreddert, die Kleinteile extrudiert und das entstandene Filament aufzuspult, sodass es für den Druck von Prototypen verwendet werden kann. So kann der Lebenszyklus des Kunststoffs mindestens um eine weitere Verwendung zur Herstellung von Prototypen erweitert werden.
 
-Erste Recherche zeigte, dass es durchaus auch mit wenigen Mitteln möglich ist, einen Extruder herzustellen:
+Eine erste Recherche zeigt, dass es durchaus auch mit wenigen Mitteln möglich ist, einen Extruder herzustellen:
 - https://www.instructables.com/id/Build-your-own-3d-printing-filament-factory-Filame/
 - https://www.instructables.com/id/Homemade-3D-Printer-Filament-Extruder/
 
