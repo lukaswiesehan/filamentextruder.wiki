@@ -1,3 +1,23 @@
-## Subsection
+## Grundgedanke
 
-Text
+Der Ursprung dieser Arbeit ist die Tatsache, dass in 3D-Druck-Werkstätten viel Kunststoff entsorgt wird, z.B. in Form von nicht mehr benötigten Prototypen
+oder Fehldrucken. Aus dem Gedanken, diesen Sachverhalt zu ändern, entstand die Idee, eine Anlage zu entwickeln und aufzubauen, die Kunststoffteile
+schreddert, die Kleinteile extrudiert und das entstandene Filament aufzuspulen, sodass es für den Druck von Prototypen verwendet werden kann. So kann
+der Lebenszyklus des Kunststoffs mindestens um eine weitere Verwendung zur Herstellung von Prototypen erweitert werden.
+
+Erste Recherche zeigte, dass es durchaus auch mit wenigen Mitteln möglich ist, einen Extruder herzustellen:
+- tbd
+- tbd
+
+Der wesentliche Unterschied zu solchen DIY-Projekten soll zum Einen eine hohe Qualität der Extrusion sein. Zum Anderen sollte die Anlage in der Lage sein, Kunststoffteile zu schreddern, sodass direkt extrusionsfähiges Granulat entsteht. Die initiale Recherche zu Schreddern zeigte allerdings, dass Entwicklung und Aufbau einer solchen Komponente den Rahmen dieses Projekts sprengen würden.
+
+## Anforderungen
+
+Nachdem das grundlegende Ziel des Projekts klar ist, können nun Anforderungen definiert werden, anhand derer der Projekterfolg beurteilt werden kann.
+
+###### Anforderungsliste
+| ID | Kategorie | Beschreibung | Typ | Soll |
+|---|---|---|---|---|
+
+
+## 
