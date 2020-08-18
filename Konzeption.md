@@ -26,6 +26,8 @@ Um eine ausreichende elektrische Sicherheit zu gewährleisten sollen alle Bautei
 
 ### Nutzerfreundlichkeit
 
+Die Bedienung des Systems soll möglichst unkompliziert erfolgen, sodass Bedienungsfehler direkt weitestgehend ausgeschlossen werden können.
+
 ### Sonstiges
 
 ## Anforderungsliste
