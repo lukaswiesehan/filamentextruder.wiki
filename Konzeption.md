@@ -18,7 +18,7 @@ Die Anforderungen teilen sich in die folgenden Kategorien auf und finden sich no
 
 ### Funktionalität
 
-Die zwei wesentlichen Grundfunktionen der Anlage sind die Extrusion von PLA-Kunststoffgranulat zu Filament und die Wicklung desselben auf eine Rolle. Dabei sollte das Granulat durchaus einen Korndurchmesser von `d = 5 mm` aufweisen können. Darüber hinaus soll es einem Benutzer der Anlage möglich sein, Prozessparameter, wie Extrusionstemperatur und Wickelgeschwindigkeit anzupassen. Dadurch wird die Verarbeitung verschiedener Kunststoffe im Grundsatz ermöglicht. 
+Die zwei wesentlichen Grundfunktionen der Anlage sind die Extrusion von PLA-Kunststoffgranulat zu Filament und die Wicklung desselben auf eine Rolle. Dabei sollte das Granulat durchaus einen Korndurchmesser von `d = 5 mm` aufweisen können. Das System soll handelsübliche Filament-Rollen aufnehmen können, welche einen Außendurchmesser von `D = 200 mm` und eine Breite von `b = 70 mm` haben. Darüber hinaus soll es einem Benutzer der Anlage möglich sein, Prozessparameter, wie Extrusionstemperatur und Wickelgeschwindigkeit anzupassen. Dadurch wird die Verarbeitung verschiedener Kunststoffe im Grundsatz ermöglicht. 
 
 ### Sicherheit
 
@@ -31,7 +31,7 @@ Nachfolgend werden die nun definierten Anforderungen der Übersicht halber tabel
 ###### Anforderungsliste
 | ID | Kategorie | Beschreibung | Typ | Soll |
 |---|---|---|---|---|
-| 010 | Funktionalität | Extrusion von PLA-Granulat | F | bis `d = 5 mm` |
-| 020 | Funktionalität | Automatische Wicklung des Filaments | F | |
+| 010 | Funktionalität | Extrusion von PLA-Granulat | F | Granulat bis `d = 5 mm` |
+| 020 | Funktionalität | Automatische Wicklung des Filaments | F | Rolle mit `D = 200 mm` und `b = 70 mm` |
 
 
