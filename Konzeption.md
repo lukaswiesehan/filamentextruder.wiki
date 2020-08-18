@@ -30,7 +30,7 @@ Nachfolgend werden die nun definierten Anforderungen der Übersicht halber tabel
 
 ###### Anforderungsliste
 | ID | Kategorie | Beschreibung | Typ | Quantifizierung |
-|---|---|---|---|---|
+|:-:|---|---|:-:|---|
 | 010 | Funktionalität | Extrusion von PLA-Granulat | F | Granulat bis `d = 5 mm` |
 | 020 | Funktionalität | Automatische Wicklung des Filaments | F | Rolle mit `D = 200 mm` und `b = 70 mm` |
 | 030 | Funktionalität | Einstellungsmöglichkeit für Prozessparameter | F | - |
