@@ -53,5 +53,6 @@ Nachfolgend werden die oben definierten Anforderungen der Übersicht halber tabe
 | 120 | Sonstiges | Transport durch Einzelperson möglich | W | - |
 | 130 | Sonstiges | Möglichkeit zur Erweiterung durch einen Schredder | W | - |
 
+## Wahl der Komponenten
 
-
+tbd
