@@ -7,9 +7,9 @@ Im Rahmen des Bachelorprojekts im 5. Semester des Bachelorstudiengangs Mechatron
 Der finale Entwicklungsstand des Projekts ist in diesem Repo in der Form dokumentiert, dass es nachgebaut werden kann. Die Entwicklung und Optimierung des Systems im Projektverlauf sind - den Anforderungen an das Bachelorprojekt entsprechend - in diesem Wiki dokumentiert.
 
 Das Wiki gliedert sich neben dieser Einführung im Wesentlichen in die Bereiche Konzeption, Entwicklung und Test, wobei sich diese Kapitel weiter aufgliedern:
-- [Einführung](https://github.com/lukaswiesehan/filamentextruder/wiki/Home)
-- [Konzeption](https://github.com/lukaswiesehan/filamentextruder/wiki/Konzeption)
+1. [Einführung](https://github.com/lukaswiesehan/filamentextruder/wiki/Home)
+2. [Konzeption](https://github.com/lukaswiesehan/filamentextruder/wiki/Konzeption)
   - Test
-- Entwicklung
+3. [Entwicklung](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung)
   - Test
-- Test
+- [Test](https://github.com/lukaswiesehan/filamentextruder/wiki/Test)
