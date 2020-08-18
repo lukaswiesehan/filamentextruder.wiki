@@ -14,6 +14,10 @@ Der wesentliche Unterschied zu solchen DIY-Projekten sollen zum Einen höhere Qu
 ## Anforderungen
 
 Nachdem das grundlegende Ziel des Projekts klar ist, können nun Anforderungen definiert werden, anhand derer der Projekterfolg beurteilt werden kann.
+Die Anforderungen teilen sich in die folgenden Kategorien auf:
+- Funktionalität
+- Sicherheit
+- Nutzerfreundlichkeit
 
 ###### Anforderungsliste
 | ID | Kategorie | Beschreibung | Typ | Soll |
