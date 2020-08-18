@@ -41,7 +41,7 @@ Nachfolgend werden die oben definierten Anforderungen der Übersicht halber tabe
 | 040 | Sicherheit | Einhausung elektrischer Bauteile | F | - |
 | 050 | Sicherheit | Netzschalter zum Trennen des Systems vom `230 V~`-Netz | F | - |
 | 060 | Sicherheit | Isolation/Schutz heißer Bauteile | F | - | 
-| 070 | Sicherheit | Kennzeichnung heißer Bauteile | F | - |
+| 070 | Sicherheit | Kennzeichnung heißer Bauteile | F | Warnzeichen W017 |
 
 
 
