@@ -9,7 +9,7 @@ Der finale Entwicklungsstand des Projekts ist in diesem Repo in der Form dokumen
 Das Wiki gliedert sich neben dieser Einführung im Wesentlichen in die Bereiche Konzeption, Entwicklung und Test, wobei sich diese Kapitel weiter aufgliedern:
 1. [Einführung](https://github.com/lukaswiesehan/filamentextruder/wiki/Home)
 2. [Konzeption](https://github.com/lukaswiesehan/filamentextruder/wiki/Konzeption)
-  2.1. Test
+    - Test
 3. [Entwicklung](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung)
-  3.1. Test
+    - Test
 4. [Test](https://github.com/lukaswiesehan/filamentextruder/wiki/Test)
