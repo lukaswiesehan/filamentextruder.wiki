@@ -22,7 +22,7 @@ Die zwei wesentlichen Grundfunktionen der Anlage sind die Extrusion von PLA-Kuns
 
 ### Sicherheit
 
-Um eine ausreichende elektrische Sicherheit zu gewährleisten sollen alle Bauteile mit offenen Kontakten, besonders aber Bauteile mit Netzspannung von `230 V~`, in einem Gehäuse untergebracht sein. Zudem muss einen Netzschalter geben, der das System spannungslos schaltet. Bauteile des Extruders, die frei zugänglich und heiß sind, müssen entsprechend gekennzeichnet werden.
+Um eine ausreichende elektrische Sicherheit zu gewährleisten sollen alle Bauteile mit offenen Kontakten, besonders aber Bauteile mit Netzspannung von `230 V~`, in einem Gehäuse untergebracht sein. Zudem muss es einen Netzschalter geben, der das System spannungslos schaltet. Heiße Bauteile des Extruders müssen isoliert oder vor Berührung geschützt werden. Sofern heiße Bauteile des Extruders zur Erfüllung ihrer Funktion frei liegen müssen, müssen diese entsprechend gekennzeichnet werden.
 
 ### Nutzerfreundlichkeit
 
