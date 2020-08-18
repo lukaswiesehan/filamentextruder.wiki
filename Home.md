@@ -5,3 +5,11 @@
 Im Rahmen des Bachelorprojekts im 5. Semester des Bachelorstudiengangs Mechatronik an der HAW Hamburg soll eine Anlage konstruiert und realisiert werden, die aus Kunststoffgranulat 3D-Druck Filament extrudiert und dieses auf entsprechende Rollen aufspult. Übergeordnetes Ziel ist es, Prototypen oder fehlgeschlagene Druckteile zu schreddern, um sie erneut zu Filament zu extrudieren und dieses erneut zu verwenden. Da sowohl die Qualität des Kunststoffs, als auch die Verarbeitbarkeit unter häufigem Aufschmelzen leiden, soll das mit der Anlage hergestellte Filament lediglich für den Druck von Prototypen verwendet werden.
 
 Der finale Entwicklungsstand des Projekts ist in diesem Repo in der Form dokumentiert, dass es nachgebaut werden kann. Die Entwicklung und Optimierung des Systems im Projektverlauf sind - den Anforderungen an das Bachelorprojekt entsprechend - in diesem Wiki dokumentiert.
+
+Das Wiki gliedert sich neben dieser Einführung im Wesentlichen in die Bereiche Konzeption, Entwicklung und Test, wobei sich diese Kapitel weiter aufgliedern:
+- Home (Einführung)
+- Konzeption
+  - Test
+- Entwicklung
+  - Test
+- Test
