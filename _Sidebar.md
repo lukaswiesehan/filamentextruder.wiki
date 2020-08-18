@@ -1,5 +1,4 @@
-#### Inhalt
----
+### Inhalt
 1. [Einführung](https://github.com/lukaswiesehan/filamentextruder/wiki/Home)
 2. [Konzeption](https://github.com/lukaswiesehan/filamentextruder/wiki/Konzeption)  
     2.1. [Projektidee](https://github.com/lukaswiesehan/filamentextruder/wiki/Konzeption#projektidee)  
