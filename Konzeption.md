@@ -6,7 +6,10 @@ Eine erste Recherche zeigt, dass es durchaus auch mit wenigen Mitteln möglich i
 - https://www.instructables.com/id/Build-your-own-3d-printing-filament-factory-Filame/
 - https://www.instructables.com/id/Homemade-3D-Printer-Filament-Extruder/
 
-Der wesentliche Unterschied zu solchen DIY-Projekten sollen zum Einen höhere Qualitäts- und Sicherheitsstandards sein. Zum Anderen sollte die Anlage in der Lage sein, Kunststoffteile zu schreddern, sodass direkt extrusionsfähiges Granulat entsteht. Die initiale Recherche zu Schreddern zeigte allerdings, dass Entwicklung und Aufbau einer solchen Komponente den Rahmen dieses Projekts sprengen würden.
+Der wesentliche Unterschied zu solchen DIY-Projekten sollen zum Einen höhere Qualitäts- und Sicherheitsstandards sein. Zum Anderen sollte die Anlage in der Lage sein, Kunststoffteile zu schreddern, sodass direkt extrusionsfähiges Granulat entsteht. Die initiale Recherche zu Schreddern zeigte allerdings, dass Entwicklung und Aufbau einer solchen Komponente den Rahmen dieses Projekts sprengen würden. So kann die grundlegende Funktionsstruktur des Systems wie folgt festgelegt werden.
+
+###### Funktionsstruktur
+![Funktionsstruktur](https://github.com/lukaswiesehan/filamentextruder/raw/master/funktionsschema.png)
 
 ## Anforderungen
 
