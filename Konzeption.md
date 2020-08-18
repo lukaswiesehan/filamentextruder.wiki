@@ -1,4 +1,4 @@
-## Projektidee
+## 2.1. Projektidee
 
 Der Ursprung dieser Arbeit ist die Tatsache, dass in 3D-Druck-Werkstätten viel Kunststoff entsorgt wird, z.B. in Form von nicht mehr benötigten Prototypen oder Fehldrucken. Aus dem Gedanken, diesen Sachverhalt zu ändern, entstand die Idee, eine Anlage zu entwickeln und aufzubauen, die Kunststoffteile schreddert, die Kleinteile extrudiert und das entstandene Filament aufzuspult, sodass es für den Druck von Prototypen verwendet werden kann. So kann der Lebenszyklus des Kunststoffs mindestens um eine weitere Verwendung zur Herstellung von Prototypen erweitert werden.
 
@@ -11,14 +11,23 @@ Der wesentliche Unterschied zu solchen DIY-Projekten sollen zum Einen höhere Qu
 ###### Funktionsstruktur
 ![Funktionsstruktur](https://github.com/lukaswiesehan/filamentextruder/raw/master/funktionsschema.png?raw=true)
 
-## Anforderungen
+## 2.2. Anforderungsdefinition
 
 Nachdem das grundlegende Ziel des Projekts klar ist, können nun Anforderungen definiert werden, anhand derer der Projekterfolg beurteilt werden kann.
-Die Anforderungen teilen sich in die folgenden Kategorien auf:
-- Funktionalität
-- Sicherheit
-- Nutzerfreundlichkeit
+Die Anforderungen teilen sich in die folgenden Kategorien auf und finden sich noch einmal zusammengefasst in untenstehender Tabelle.
+
+### 2.2.1. Funktionalität
+
+Die zwei wesentlichen Grundfunktionen der Anlage sind die Extrusion von PLA-Kunststoffgranulat zu Filament und die Wicklung desselben auf eine Rolle. Dabei sollte das Granulat durchaus einen Korndurchmesser von `d = 5 mm` aufweisen können. Darüber hinaus soll es einem Benutzer der Anlage möglich sein, Prozessparameter, wie Extrusionstemperatur und Wickelgeschwindigkeit anzupassen. Dadurch wird die Verarbeitung verschiedener Kunststoffe im Grundsatz ermöglicht. 
+
+### 2.2.2. Sicherheit
+
+### 2.2.3. Nutzerfreundlichkeit
+
+## 2.3 Anforderungsliste
 
 ###### Anforderungsliste
 | ID | Kategorie | Beschreibung | Typ | Soll |
 |---|---|---|---|---|
+
+## 2.4. 
