@@ -31,6 +31,7 @@ Die Bedienung des Systems soll möglichst unkompliziert erfolgen, sodass Bedienu
 ### Sonstiges
 
 Um einen einfachen Transport zu ermöglichen, soll das Gesamtsystem möglichst kompakt sein. Es sollte problemlos von einer einzelnen Person getragen werden können, ohne dass Änderungen oder Demontagen vorgenommen werden müssen. Zudem sollte der Ursprungsgedanke während der Entwicklung nicht verloren gehen, sodass das System in Zukunft durch einen Schredder erweitert werden kann, der im Optimalfall direkt mit der Extrudereinheit verknüpft ist.
+Zudem sollten die Kosten des Systems `1500 €` nicht übersteigen.
 
 ## Anforderungsliste
 
@@ -52,7 +53,11 @@ Nachfolgend werden die oben definierten Anforderungen der Übersicht halber tabe
 | 110 | Nutzerfreundlichkeit | Werkzeugfreier Rollenwechsel | W | - |
 | 120 | Sonstiges | Transport durch Einzelperson möglich | W | - |
 | 130 | Sonstiges | Möglichkeit zur Erweiterung durch einen Schredder | W | - |
+| 140 | Sonstiges | Einhaltung des Budgets | F | max. `1500 €`
 
 ## Komponentenauswahl
 
-tbd
+Auf Basis dieser Anforderungen erfolgt nachfolgend eine Auswahl von Komponenten, die sich für eine kosteneffizente Entwicklung des Systems eignen.
+
+### Extruder
+
