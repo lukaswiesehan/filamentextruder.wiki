@@ -58,7 +58,10 @@ Nachfolgend werden die oben definierten Anforderungen der Übersicht halber tabe
 ## Komponentenauswahl
 
 Auf Basis dieser Anforderungen erfolgt nachfolgend eine Auswahl von Komponenten, die sich für eine kosteneffizente Entwicklung des Systems eignen.
+
+<div style="background-color:#f6f8fa; border-radius:6px; padding:6px;">
 An dieser Stelle sei bereits erwähnt, dass sich die hier gewählten Komponenten von denen des finalen Systems unterscheiden, da sich während der Entwicklung einige Schwierigkeiten herausstellten.
+</div>
 
 ### Extruder
 
