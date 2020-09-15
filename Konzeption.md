@@ -57,11 +57,11 @@ Nachfolgend werden die oben definierten Anforderungen der Übersicht halber tabe
 
 ## Komponentenauswahl
 
-Auf Basis dieser Anforderungen erfolgt nachfolgend eine Auswahl von Komponenten, die sich für eine kosteneffizente Entwicklung des Systems eignen.
-
-<div style="background-color:#f6f8fa; border-radius:6px; padding:6px;">
+Auf Basis dieser Anforderungen erfolgt nachstehend eine Auswahl von Komponenten, die sich für eine kosteneffizente Entwicklung des Systems eignen.
 An dieser Stelle sei bereits erwähnt, dass sich die hier gewählten Komponenten von denen des finalen Systems unterscheiden, da sich während der Entwicklung einige Schwierigkeiten herausstellten.
-</div>
 
 ### Extruder
+
+Bei der Auswahl des Extruders als Kern des Systems ging es vor allem um die Einhaltung des Budgets, da eine Eigenkonstruktion inklusive Schnecke, Heizkörper und Düse den Rahmen des Bachelorprojekts überschreiten würde. Für den Gebrauch außerhalb der Industrie finden sich kaum Angebote, die nicht bereits ein vollständiges, nutzerfreundliches System, sondern lediglich den Extruder selbst beinhalten. Nach einiger Recherche stellte sich der Hersteller [Felfil](https://felfil.com/?v=5ea34fa833a1) heraus, der mit dem [Evo Basic Kit](https://felfil.com/shop/felfil-evo-basic-kit/?v=5ea34fa833a1) einen Bausatz anbietet, der lediglich aus den mechanischen Basiskomponenten eines Extruders besteht. 
+
 
