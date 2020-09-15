@@ -71,3 +71,12 @@ Neben der Aktorik des Extruders wird ein Temperatursensor benötigt, der eine Re
 ### Wicklungsmechanismus
 
 Um das Filament nach der Extrusion aufzuspulen, werden Aktoren benötigt, die die Filamentrolle drehen und das Filament auf der Breite der Rolle zu positionieren. Hier kommen einfache [NEMA-17 Schrittmotoren](https://www.conrad.de/de/p/joy-it-schrittmotor-nema-17-01-nema-17-01-0-4-nm-1-68-a-wellen-durchmesser-5-mm-1597325.html) zum Einsatz. Zur Positionierung des Filaments auf der Breite der Rolle wird ein Sensor benötigt, der zum Referenzieren der Motorposition verwendet werden kann. Der Einfachheit halber wurde hier ein günstiger [optischer Sensor](https://www.amazon.de/Homyl-Optischer-Begrenzungsschalter-Endanschlag-Werkzeuge-Rot/dp/B07MHFTVNF/) gewählt. Zur Steuerung der Schrittmotoren werden außerdem zwei [Schrittmotortreiber](https://www.conrad.de/de/p/makerfactory-schrittmotor-treiber-modul-mf-4838337-1-st-1612779.html) benötigt, die für den Spannungsbereich von `24 V` ausgelegt sind.
+
+### Steuerung
+
+- Raspberry 
+- Stepdown
+
+### Sonstiges
+
+- Kaltgerätekabel & -buchse
