@@ -74,8 +74,7 @@ Um das Filament nach der Extrusion aufzuspulen, werden Aktoren benötigt, die di
 
 ### Steuerung
 
-- Raspberry 
-- Stepdown
+Für die Steuerung der Anlage wird ein Mikroprozessor oder Computer benötigt, der optimalerweise über I/O-Schnittstellen verfügt, mithilfe derer z.B. die Schrittmotortreiber und Mosfets angesteuert werden können. Im Wesentlichen stehen hier der Raspberry Pi und diverse Arduinos zur Auswahl. Die Wahl fiel hier auf einen [Raspberry Pi 3B+](https://www.conrad.de/de/p/raspberry-pi-3-b-1-gb-4-x-1-4-ghz-raspberry-pi-1668026.html), da die Steuerung hierauf zum Einen in Python entwickelt werden kann. Zum Anderen bietet der Raspberry mit seinem integrierten WiFi-Modul die Möglichkeit, eine Benutzeroberfläche bereitzustellen, die über einen Computer aufgerufen werden kann, der sich im selben Netzwerk befindet. Da der Raspberry über USB/5V versorgt werden muss, wird ein zusätzlicher [Spannungswandler LM2596S](https://www.az-delivery.de/products/lm2596s-dc-dc-step-down-modul-1) zur Wandlung `24 V`-`5 V` benötigt. 
 
 ### Sonstiges
 
