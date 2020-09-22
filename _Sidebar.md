@@ -6,5 +6,8 @@
     2.3. [Anforderungsliste](https://github.com/lukaswiesehan/filamentextruder/wiki/Konzeption#anforderungsliste)  
     2.4. [Komponentenauswahl](https://github.com/lukaswiesehan/filamentextruder/wiki/Konzeption#komponentenauswahl)
 3. [Entwicklung](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung)  
-    3.1. Test  
+    3.1. [Temperaturregelung](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#temperaturregelung)  
+    3.2. [Wicklungsmechanismus](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#wicklungsmechanismus)  
+    3.3. [Finite State Machine](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#finite-state-machine)  
+    3.4. [HMI](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#hmi)  
 4. [Test](https://github.com/lukaswiesehan/filamentextruder/wiki/Test)
