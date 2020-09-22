@@ -10,6 +10,8 @@ Zu Beginn wird die Basishardware des Systems zusammengebaut, sodass der Extruder
 - Heizpatronen an jeweils ein Mosfet-Modul anschließen
 - Mosfet-Module mit `24 V` Eingangsspannung versorgen
 
+### Auslesen des PT100
+
 Zur initialen Entwicklung der Temperaturregelung wird der Einfachheit halber ein Arduino Uno verwendet. Hierzu wird der Arduino über USB mit einem Computer und über den SPI-Bus mit dem Temperatur-Sensorsignalverstärker verbunden. Dieser wird an `5 V` und `GND` des Arduinos und mit den Pins `SDI`, `SDO`, `CS` und `CLK` an vier beliebige Digitalpins des Arduinos angeschlossen. Mithilfe der Bibliothek `[Adafruit_MAX31865.h](https://github.com/adafruit/Adafruit_MAX31865)`, die speziell für den Sensorsignalverstärker entwickelt wurde, kann nun ganz einfach die Temperatur am PT100 gemessen werden.
 
 ```c++
@@ -39,9 +41,11 @@ void loop() {
 }
 ```
 
-### PID-Regelung
+### Ansteuerung der Heater
 
 Die drei Mosfet-Module zur Ansteuerung der Heizpatronen werden ebenfalls jeweils an `5 V` und `GND` des Arduinos angelegt. Außerdem wird jedes Modul mit dem Signal-Pin an einen [PWM](https://www.arduino.cc/reference/en/language/functions/analog-io/analogwrite/)-Ausgang des Arduinos gelegt.
+
+### PID-Regelung
 
 ## Wicklungsmechanismus
 
