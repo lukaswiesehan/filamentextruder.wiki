@@ -78,4 +78,4 @@ Für die Steuerung der Anlage wird ein Mikroprozessor oder Computer benötigt, d
 
 ### Sonstiges
 
-- Kaltgerätekabel & -buchse
+Zum Anschluss des Systems an das `230 V`-Netz werden ein [Kaltgerätekabel](https://www.conrad.de/de/p/digitus-strom-anschlusskabel-1x-schutzkontakt-stecker-1x-kaltgeraete-buchse-c13-0-75-m-schwarz-678271.html) und eine entsprechende [Kaltgerätebuchse](https://www.amazon.de/Hifi-Lab-Einbau-Stecker-Einbau-Buchse-Kaltger%C3%A4te-Buchse/dp/B01H5MK3OI) benötigt. Ein mögliches Gehäuse soll erst nach erfolgreicher Entwicklung der Funktionalität des Systems entworfen werden.
