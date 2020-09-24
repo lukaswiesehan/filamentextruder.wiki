@@ -125,11 +125,11 @@ Die Erhöhung der Parameters `K_P` ergab nachfolgenden Verlauf der Temperaturreg
 
 Nach Ziegler und Nichols berechnen sich die finalen Reglerparameter nun nach folgendem Muster.
 
-<img src="http://chart.apis.google.com/chart?cht=tx&chl= K_p = 0.6 \cdot K_{p, krit} = 0.6 \cdot 150 = 90">
+<p><img src="http://chart.apis.google.com/chart?cht=tx&chl= K_p = 0.6 \cdot K_{p, krit} = 0.6 \cdot 150 = 90"></p>
 
-<img src="http://chart.apis.google.com/chart?cht=tx&chl= K_i = \frac{1}{T_i} = \frac{K_p}{T_n} = \frac{K_p}{0.5 \cdot T_{krit}} = \frac{90}{0.5 \cdot 100} = 1.8">
+<p><img src="http://chart.apis.google.com/chart?cht=tx&chl= K_i = \frac{1}{T_i} = \frac{K_p}{T_n} = \frac{K_p}{0.5 \cdot T_{krit}} = \frac{90}{0.5 \cdot 100} = 1.8"></p>
 
-<img src="http://chart.apis.google.com/chart?cht=tx&chl= K_d = K_p \cdot T_v = K_p \cdot 0.125 \cdot T_{krit} = 90 \cdot 0.12 \cdot 100 = 1080">
+<p><img src="http://chart.apis.google.com/chart?cht=tx&chl= K_d = K_p \cdot T_v = K_p \cdot 0.125 \cdot T_{krit} = 90 \cdot 0.12 \cdot 100 = 1080"></p>
 
 Werden die berechneten Reglerparameter nun in obiges Arduino-Projekt übertragen, ergibt sich folgender Verlauf der Temperaturregelung.
 
