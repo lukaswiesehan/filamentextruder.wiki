@@ -86,7 +86,7 @@ Aus der soeben beschriebenen Komponentenauswahl ergibt sich folgende initiale St
 
 ###### Stückliste
 | Anzahl | Bezeichnung | Preis |
-|:---:| --- | --- |:---:|
+|:---:| --- |:---:|
 | 1x | [Felfil Evo Basic Kit](https://felfil.com/shop/felfil-evo-basic-kit/?v=5ea34fa833a1) | 299,00€ |
 | 3x | [`24 V`-Heizpatrone](https://www.conrad.de/de/p/24v-40w-heizpatrone-j-head-hotend-heater-cartridge-3d-drucker-802287254.html) | 4,50€ |
 | 1x | [`24 V`-Netzteil](https://www.conrad.de/de/p/mean-well-rsp-320-24-ac-dc-netzteilbaustein-geschlossen-13-4-a-321-6-w-24-v-dc-1293056.html) | 60,43€ |
@@ -104,4 +104,4 @@ Aus der soeben beschriebenen Komponentenauswahl ergibt sich folgende initiale St
 | 1x | [Kaltgerätebuchse](https://www.amazon.de/Hifi-Lab-Einbau-Stecker-Einbau-Buchse-Kaltger%C3%A4te-Buchse/dp/B01H5MK3OI) | 6,39€ |
 | 1x | [Kaltegeräte-Anschlusskabel](https://www.conrad.de/de/p/hawa-1008230-kaltgeraete-anschlusskabel-schwarz-2-00-m-621535.html) | 4,86€ |
 
-Die Kosten dieser Auswahl an Komponenten summieren sich auf **576,11€**.
+Die Kosten dieser Auswahl an Komponenten summieren sich auf **576,11€**
