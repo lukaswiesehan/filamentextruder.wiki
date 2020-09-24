@@ -12,7 +12,7 @@ Zu Beginn wird die Basishardware des Systems zusammengebaut, sodass der Extruder
 
 ### Auslesen des PT100
 
-Zur initialen Entwicklung der Temperaturregelung wird der Einfachheit halber ein Arduino Uno verwendet. Hierzu wird der Arduino über USB mit einem Computer und über den SPI-Bus mit dem Temperatur-Sensorsignalverstärker verbunden. Dieser wird an `5 V` und `GND` des Arduinos und mit den Pins `SDI`, `SDO`, `CS` und `CLK` an vier beliebige Digitalpins des Arduinos angeschlossen. Mithilfe der Bibliothek `[Adafruit_MAX31865.h](https://github.com/adafruit/Adafruit_MAX31865)`, die speziell für den Sensorsignalverstärker entwickelt wurde, kann nun ganz einfach die Temperatur am PT100 gemessen werden.
+Zur initialen Entwicklung der Temperaturregelung wird der Einfachheit halber ein Arduino Uno verwendet. Hierzu wird der Arduino über USB mit einem Computer und über den SPI-Bus mit dem Temperatur-Sensorsignalverstärker verbunden. Dieser wird an `5 V` und `GND` des Arduinos und mit den Pins `SDI`, `SDO`, `CS` und `CLK` an vier beliebige Digitalpins des Arduinos angeschlossen. Mithilfe der Bibliothek [`Adafruit_MAX31865.h`](https://github.com/adafruit/Adafruit_MAX31865), die speziell für den Sensorsignalverstärker entwickelt wurde, kann nun ganz einfach die Temperatur am PT100 gemessen werden.
 
 ```c++
 //Include libraries
@@ -43,9 +43,98 @@ void loop() {
 
 ### Ansteuerung der Heater
 
-Die drei Mosfet-Module zur Ansteuerung der Heizpatronen werden ebenfalls jeweils an `5 V` und `GND` des Arduinos angelegt. Außerdem wird jedes Modul mit dem Signal-Pin an einen [PWM](https://www.arduino.cc/reference/en/language/functions/analog-io/analogwrite/)-Ausgang des Arduinos gelegt.
+Die drei Mosfet-Module zur Ansteuerung der Heizpatronen werden ebenfalls jeweils an `5 V` und `GND` des Arduinos angelegt. Außerdem wird jedes Modul mit dem Signal-Pin an einen [PWM](https://www.arduino.cc/reference/en/language/functions/analog-io/analogwrite/)-Ausgang des Arduinos gelegt. Die Heizpatronen werden an den Ausgang der Mosfet-Module angeschlossen, wobei die Polarität keine Rolle spielt. Das Mosfet-Modul muss nun am Eingang mit `24 V` versorgt werden. Über ein PWM-Signal kann der Stromfluss durch die Heizpatronen und damit deren Leistung nahezu stufenlos gesteuert werden. 
 
 ### PID-Regelung
+
+Die Nutzung der Arduino-Bibliothek [`PID_v1.h`](https://github.com/br3ttb/Arduino-PID-Library) ermöglicht eine einfache Regelung der Temperatur. Die Implementierung der Regelung in den obigen Code ergibt nun folgendes Arduino-Programm. Das PID-Objekt berechnet anhand der Soll- und Ist-Temperatur einen Wert zwischen `0` und `255`, der mit `analogWrite()` direkt als PWM-Signal an die Mosfet-Module ausgegeben werden kann.
+
+```c++
+//Include libraries
+#include <Adafruit_MAX31865.h>
+#include <PID_v1.h>
+
+//Define temperature sensor pins 
+#define MAX31865_CS 9 //Any digital pin
+#define MAX31865_DI 10 //Any digital pin
+#define MAX31865_DO 11 //Any digital pin
+#define MAX31865_CLK 12 //Any digital pin  
+
+//Define heater pins
+#define HEATER_1 3 //PWM pin
+#define HEATER_2 5 //PWM pin
+#define HEATER_3 6 //PWM pin
+
+//Define PT100 parameters
+#define RREF 430.0
+#define RNOMINAL 100.0
+
+//Define PID parameters
+#define K_P 150.0
+#define K_I 0
+#define K_D 0
+
+double heaterOutput;
+double nominalTemp = 165.0; //[°C]
+double actualTemp = 0.0; //[°C]
+
+//Declare temperature sensor 
+Adafruit_MAX31865 pt100(MAX31865_CS, MAX31865_DI, MAX31865_DO, MAX31865_CLK);
+
+//Declare PID object
+PID pid(&actualTemp, &heaterOutput, &nominalTemp, K_P, K_I, K_D, DIRECT);
+
+void setup() {
+  Serial.begin(9600);
+  pt100.begin(MAX31865_2WIRE);
+  pid.SetMode(AUTOMATIC);
+  pinMode(HEATER_1, OUTPUT);
+  pinMode(HEATER_2, OUTPUT);
+  pinMode(HEATER_3, OUTPUT);
+}
+
+void loop() {
+  //Read current temperature
+  actualTemp = pt100.temperature(RNOMINAL, RREF);
+
+  //Calculate PID output
+  pid.Compute();
+
+  //Update heater outputs
+  analogWrite(HEATER_1, heaterOutput);
+  analogWrite(HEATER_2, heaterOutput);
+  analogWrite(HEATER_3, heaterOutput);
+
+  //Print current temperature
+  Serial.println(String(actualTemp));
+}
+```
+
+### Anpassung der Reglerparameter
+
+Die Reglerparameter `K_P`, `K_I` und `K_D` müssen nun an das System angepasst werden. Durch eine sorgfältige Einstellung dieser Parameter ergibt sich ein Regelungsvorgang, der Dynamik und Genauigkeit optimal kombiniert. Die Anpassung der Reglerparameter erfolgt hier mithilfe der [Einstellregeln nach Ziegler und Nichols](https://de.wikipedia.org/wiki/Faustformelverfahren_(Automatisierungstechnik)#Methode_von_Ziegler_und_Nichols).
+
+Dabei werden im ersten Schritt die Parameter `K_I = K_D = 0` und `K_P = 1` gesetzt. Nun folgen mehrere Iterationen, in denen `K_P` stetig erhöht und dabei der Regelvorgang aufgezeichnet wird, bis sich in der Temperatur eine gleichmäßige Schwingung einstellt. Sofern eine solche Schwingung zu beobachten ist, ist die kritische Verstärkung `K_P_krit` erreicht.
+
+*Hinweis: Damit der Regler direkt für den finalen Prototypen eingestellt werden kann, wird der Extruder bereits zu diesem Zeitpunkt hitzeisoliert.*
+
+Die Erhöhung der Parameters `K_P` ergab nachfolgenden Verlauf der Temperaturregelung, weshalb `K_P_krit = 150` angenommen wird. Weiterhin lässt sich aus dem Plot eine Periodendauer von `T_krit = 100 s` ablesen.
+
+###### Temperaturregelung mit `K_P = 150`
+<p align="center"><img src="https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_kp150.png?raw=true" alt="Temperaturregelung"></p>
+
+Nach Ziegler und Nichols berechnen sich die finalen Reglerparameter nun nach folgendem Muster.
+
+$$ K_p = 0.6 \cdot K_{p, krit} = 0.6 \cdot 150 = 90 $$
+$$ K_i = \frac{1}{T_i} = \frac{K_p}{T_n} = \frac{K_p}{0.5 \cdot T_{krit}} = \frac{90}{0.5 \cdot 100} = 1.8 $$
+$$ K_d = K_p \cdot T_v = K_p \cdot 0.125 \cdot T_{krit} = 90 \cdot 0.12 \cdot 100 = 1080 $$
+
+Werden die berechneten Reglerparameter nun in obiges Arduino-Projekt übertragen, ergibt sich folgender Verlauf der Temperaturregelung.
+
+###### Temperaturregelung mit eingestelltem Regler
+<p align="center"><img src="https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_final.png?raw=true" alt="Temperaturregelung"></p>
+
+Aufgrund der Trägheit des Systems kann die Regelung keine hohe Dynamik erreichen, allerdings ist die stationäre Genauigkeit der Regelung für die Anwendung im Extruder von höherer Bedeutung, da für die Extrusion eine konstante Temperatur benötigt wird. Damit ist der hier implementierte PID-Regler für die Anwendung im Extruder sehr gut geeignet.
 
 ## Wicklungsmechanismus
 
