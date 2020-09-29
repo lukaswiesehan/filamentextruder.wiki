@@ -121,7 +121,7 @@ Dabei werden im ersten Schritt die Parameter `K_I = K_D = 0` und `K_P = 1` geset
 Die Erhöhung der Parameters `K_P` ergab nachfolgenden Verlauf der Temperaturregelung, weshalb `K_P_krit = 150` angenommen wird. Weiterhin lässt sich aus dem Plot eine Periodendauer von `T_krit = 100 s` ablesen.
 
 ###### Temperaturregelung mit `K_P = 150`
-<p align="center"><img src="https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_kp150.png?raw=true" alt="Temperaturregelung"></p>
+![Temperaturregelung](https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_kp150.png?raw=true)
 
 Nach Ziegler und Nichols berechnen sich die finalen Reglerparameter nun nach folgendem Muster.
 
@@ -134,7 +134,7 @@ Nach Ziegler und Nichols berechnen sich die finalen Reglerparameter nun nach fol
 Werden die berechneten Reglerparameter nun in obiges Arduino-Projekt übertragen, ergibt sich folgender Verlauf der Temperaturregelung.
 
 ###### Temperaturregelung mit eingestelltem Regler
-<p align="center"><img src="https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_final.png?raw=true" alt="Temperaturregelung"></p>
+<p><img src="https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_final.png?raw=true" alt="Temperaturregelung"></p>
 
 Aufgrund der Trägheit des Systems kann die Regelung keine hohe Dynamik erreichen, allerdings ist die stationäre Genauigkeit der Regelung für die Anwendung im Extruder von höherer Bedeutung, da für die Extrusion eine konstante Temperatur benötigt wird. Damit ist der hier implementierte PID-Regler für die Anwendung im Extruder sehr gut geeignet.
 
