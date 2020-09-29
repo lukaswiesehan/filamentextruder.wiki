@@ -152,4 +152,7 @@ Eine nähere Auseinandersetzung mit dem System ergibt, dass diese Zustände zwar
 
 Obige Überlegungen ergeben einen Zustandsautomaten, der nachfolgend vereinfacht dargestellt ist.
 
+###### Vereinfachtes Schema des Zustandsautomaten
+![Zustandsautomat](https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/initial_fsm.png?raw=true)
+
 ## HMI
