@@ -134,12 +134,18 @@ Nach Ziegler und Nichols berechnen sich die finalen Reglerparameter nun nach fol
 Werden die berechneten Reglerparameter nun in obiges Arduino-Projekt übertragen, ergibt sich folgender Verlauf der Temperaturregelung.
 
 ###### Temperaturregelung mit eingestelltem Regler
-<p><img src="https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_final.png?raw=true" alt="Temperaturregelung"></p>
+![Temperaturregelung](https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_final.png?raw=true)
 
 Aufgrund der Trägheit des Systems kann die Regelung keine hohe Dynamik erreichen, allerdings ist die stationäre Genauigkeit der Regelung für die Anwendung im Extruder von höherer Bedeutung, da für die Extrusion eine konstante Temperatur benötigt wird. Damit ist der hier implementierte PID-Regler für die Anwendung im Extruder sehr gut geeignet.
 
 ## Wicklungsmechanismus
 
 ## Finite State Machine
+
+Eine einfache Möglichkeit, steuerungstechnische Abläufe zu implementieren, ist eine sog. [Finite State Maschine (Zustandsautomat)](https://de.wikipedia.org/wiki/Endlicher_Automat). Da das Extruder-System einem festgelegten Prozess-Ablauf folgt, um seiner Funktion gerecht zu werden, bietet sich eine Anlehnung der FSM an diesen Ablauf an:
+- Initialisierung
+- Aufheizen des Extruders
+- Starten der Extrusion
+- Starten der Wicklung
 
 ## HMI
