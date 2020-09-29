@@ -142,10 +142,14 @@ Aufgrund der Trägheit des Systems kann die Regelung keine hohe Dynamik erreiche
 
 ## Finite State Machine
 
-Eine einfache Möglichkeit, steuerungstechnische Abläufe zu implementieren, ist eine sog. [Finite State Maschine (Zustandsautomat)](https://de.wikipedia.org/wiki/Endlicher_Automat). Da das Extruder-System einem festgelegten Prozess-Ablauf folgt, um seiner Funktion gerecht zu werden, bietet sich eine Anlehnung der FSM an diesen Ablauf an:
-- Initialisierung
-- Aufheizen des Extruders
-- Starten der Extrusion
-- Starten der Wicklung
+Eine einfache Möglichkeit, steuerungstechnische Abläufe zu implementieren, ist eine sog. [Finite State Maschine (Zustandsautomat)](https://de.wikipedia.org/wiki/Endlicher_Automat). Da das Extruder-System einem festgelegten Prozess-Ablauf folgt, um seiner Funktion gerecht zu werden, bietet sich eine grobe Anlehnung der FSM an diesen Ablauf an:
+
+1. Aufheizen des Extruders
+2. Starten der Extrusion
+3. Starten der Wicklung
+
+Eine nähere Auseinandersetzung mit dem System ergibt, dass diese Zustände zwar die Basis des Prozesses bilden, der Zustandsautomat aber durchaus um einige zusätzliche States erweitert werden muss. Das System benötigt einen *Initialisierungs*-Zustand, in dem es sich beim Start befindet. Dieser wird benötigt, um z.B. Software-Objekte zu erstellen und diese mit Standardwerten an das System anzupassen. 
+
+Obige Überlegungen ergeben einen Zustandsautomaten, der nachfolgend vereinfacht dargestellt ist.
 
 ## HMI
