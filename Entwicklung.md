@@ -156,3 +156,37 @@ Obige Überlegungen ergeben einen Zustandsautomaten, der nachfolgend vereinfacht
 ![Zustandsautomat](https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/initial_fsm.png?raw=true)
 
 ## HMI
+
+Das Interface, über das die Anlage gesteuert werden soll, sollte initial eine Oberfläche sein, die vom 
+Raspberry Pi über einen Webserver bereitgestellt wird. So wird kein Display benötigt und die Oberfläche
+kann von jedem beliebigen PC erreicht werden, der sich im selben Netzwerk befindet, wie der Raspberry Pi. 
+
+Nähere Recherche hat gezeigt, dass eine Integration von HMI-Server und Anlagensteuerung auf dem Raspberry 
+die Nutzung mehrerer Prozesse erfordert, die miteinander kommunizieren müssen. Eine solche Implementierung ist
+zwar möglich, aufgrund mangelnder Erfahrung in diesem Bereich allerdings nicht im Rahmen des Bachelorprojekts 
+umsetzbar. Aus diesem Grund wurde noch während der Recherche zu diesem Thema entschieden, die Steuerung des 
+Systems auf einem Arduino zu implementieren und an diesen ein Touch-Display als HMI anzuschließen.
+
+### Wahl des Displays
+
+Grundsätzlich ist die Ansteuerung eines Touch-Displays mit dem Arduino recht ressourcenaufwändig, während das 
+Ergebnis im Bezug auf Nutzerfreundlichkeit nicht wirklich zufriedenstellend ist. Alternativ zur Steuerung des
+Displays über den Arduino kann ein Touch-Display verwendet werden, welches mit einem Prozessor ausgestattet 
+ist, der die Ein- und Ausgabe auf dem Display übernimmt und über eine serielle Schnittstelle mit dem Arduino
+kommuniziert. So kann die Schnittstelle benutzt werden, um bei einem Touch auf ein bestimmtes Element eine
+Funktion auf dem Arduino aufzurufen, oder um auf dem Display angezeigte Parameter zu modifizieren. 
+
+Der Hersteller [Nextion](https://nextion.tech/) bietet solche Displays, sowie Software zur Programmierung der 
+Displays und Libraries zur Anbindung der Displays an Arduinos an. Die Abwägung von Displaygröße und
+Anschaffungskosten führte zur Wahl eines [Nextion NX4024K032](https://nextion.tech/datasheets/nx4024k032/).
+
+### Entwurf der Bedienoberfläche
+
+Die Benutzeroberfläche kann mithilfe der von Nextion bereitgestellten Software *Nextion Editor* erstellt werden.
+Der Editor bietet eine Oberfläche, in der Buttons, Text, Bilder und weitere Elemente per Drag-and-Drop zu 
+einzelnen Seiten zusammengestellt werden. 
+
+###### Nextion Editor
+![Nextion Editor](nextion_editor.png)
+
+### Anbindung an den Arduino
