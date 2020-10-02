@@ -121,7 +121,7 @@ Dabei werden im ersten Schritt die Parameter `K_I = K_D = 0` und `K_P = 1` geset
 Die Erhöhung der Parameters `K_P` ergab nachfolgenden Verlauf der Temperaturregelung, weshalb `K_P_krit = 150` angenommen wird. Weiterhin lässt sich aus dem Plot eine Periodendauer von `T_krit = 100 s` ablesen.
 
 ###### Temperaturregelung mit `K_P = 150`
-![Temperaturregelung](https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_kp150.png?raw=true)
+![Temperaturregelung](pid_kp150.png)
 
 Nach Ziegler und Nichols berechnen sich die finalen Reglerparameter nun nach folgendem Muster.
 
@@ -134,7 +134,7 @@ Nach Ziegler und Nichols berechnen sich die finalen Reglerparameter nun nach fol
 Werden die berechneten Reglerparameter nun in obiges Arduino-Projekt übertragen, ergibt sich folgender Verlauf der Temperaturregelung.
 
 ###### Temperaturregelung mit eingestelltem Regler
-![Temperaturregelung](https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/pid_final.png?raw=true)
+![Temperaturregelung](pid_final.png)
 
 Aufgrund der Trägheit des Systems kann die Regelung keine hohe Dynamik erreichen, allerdings ist die stationäre Genauigkeit der Regelung für die Anwendung im Extruder von höherer Bedeutung, da für die Extrusion eine konstante Temperatur benötigt wird. Damit ist der hier implementierte PID-Regler für die Anwendung im Extruder sehr gut geeignet.
 
@@ -153,7 +153,7 @@ Eine nähere Auseinandersetzung mit dem System ergibt, dass diese Zustände zwar
 Obige Überlegungen ergeben einen Zustandsautomaten, der nachfolgend vereinfacht dargestellt ist.
 
 ###### Vereinfachtes Schema des Zustandsautomaten
-![Zustandsautomat](https://github.com/lukaswiesehan/filamentextruder/blob/master/wiki-assets/initial_fsm.png?raw=true)
+![Zustandsautomat](initial_fsm.png)
 
 ## HMI
 
@@ -188,5 +188,23 @@ einzelnen Seiten zusammengestellt werden.
 
 ###### Nextion Editor
 ![Nextion Editor](nextion_editor.png)
+
+Die Oberfläche wird in mehrere Seiten unterteilt, die in etwa den States der Anlage entsprechen:
+
+- Initialisierung
+- Idle
+- Aufheizen
+- Extrusion
+- Wicklung
+- Settings
+
+Der State RefStep, in dem der Positionierungsmotor seine Nullposition referenziert, wird im Display in die
+Initialisierungs-Seite implementiert. Der Ready-State, in dem der Bediener die Extrusion aktivieren kann,
+ist in die Seite *Aufheizen* integriert - sobald die notwendige Temperatur erreicht ist, wird der entsprechende
+Button aktiviert. Außerdem wird eine Seite integriert, in der der Bediener einige Einstellungen vornehmen kann.
+Damit ergeben sich die nachfolgend dargestellten Seiten.
+
+###### Seiten der Benutzeroberfläche
+![Benutzeroberfläche](hmi_pages.png)
 
 ### Anbindung an den Arduino
