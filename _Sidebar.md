@@ -11,4 +11,3 @@
     3.3. [Wicklung](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#wicklungsmechanismus)  
     3.4. [Finite State Machine](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#finite-state-machine)  
     3.5. [HMI](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#hmi)  
-4. [Test](https://github.com/lukaswiesehan/filamentextruder/wiki/Test)
