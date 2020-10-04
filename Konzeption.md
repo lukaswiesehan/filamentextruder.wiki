@@ -106,4 +106,4 @@ Aus der soeben beschriebenen Komponentenauswahl ergibt sich folgende initiale St
 
 Die Kosten dieser Auswahl an Komponenten summieren sich auf **576,11€**
 
-*Hinweis: Es handelt sich um eine initiale Stückliste. Während der Entwicklung ergaben sich einige Änderungen - die finale Stückliste findet sich auf der Startseite des Repos.*
+*Hinweis: Es handelt sich um eine initiale Stückliste. Während der Entwicklung ergaben sich einige Änderungen - die finale Stückliste findet sich auf der [Startseite des Repos](https://github.com/lukaswiesehan/filamentextruder).*
