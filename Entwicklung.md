@@ -138,6 +138,11 @@ Werden die berechneten Reglerparameter nun in obiges Arduino-Projekt übertragen
 
 Aufgrund der Trägheit des Systems kann die Regelung keine hohe Dynamik erreichen, allerdings ist die stationäre Genauigkeit der Regelung für die Anwendung im Extruder von höherer Bedeutung, da für die Extrusion eine konstante Temperatur benötigt wird. Damit ist der hier implementierte PID-Regler für die Anwendung im Extruder sehr gut geeignet.
 
+## Einfülltrichter
+
+Da der Extruder-Bausatz nur wesentliche Komponenten enthält, muss ein Trichter entworfen werden, der an den Trichter montiert werden kann und als Einfülltrichter für das Kunststoff-Rohmaterial dient. Der Getriebeblock
+des Bausatzes bietet zwei freie Aufnahmen, an denen ein Trichter angebracht werden kann. 
+
 ## Wicklungsmechanismus
 
 Für den Wicklungsmechanismus stehen zwei Schrittmotoren zur Verfügung, die über entsprechende Treiber angesteuert
