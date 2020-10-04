@@ -141,7 +141,12 @@ Aufgrund der Trägheit des Systems kann die Regelung keine hohe Dynamik erreiche
 ## Einfülltrichter
 
 Da der Extruder-Bausatz nur wesentliche Komponenten enthält, muss ein Trichter entworfen werden, der an den Trichter montiert werden kann und als Einfülltrichter für das Kunststoff-Rohmaterial dient. Der Getriebeblock
-des Bausatzes bietet zwei freie Aufnahmen, an denen ein Trichter angebracht werden kann. 
+des Bausatzes bietet zwei freie Aufnahmen, an denen ein Trichter angebracht werden kann. Der Einfachheit halber wird ein Trichter konstruiert, der aus `2 mm` starkem Blech gebogen werden kann.
+
+###### Konstruktion des Trichters
+![Einfülltrichter](einfuelltrichter.png)
+
+Die technischen Zeichnungen zur Fertigung des Einfülltrichters sind in [`cad/zeichnungen`](https://github.com/lukaswiesehan/filamentextruder/tree/master/cad) abgelegt.
 
 ## Wicklungsmechanismus
 
