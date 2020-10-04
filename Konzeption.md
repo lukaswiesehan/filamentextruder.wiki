@@ -26,7 +26,7 @@ Um eine ausreichende elektrische Sicherheit zu gewährleisten sollen alle Bautei
 
 ### Nutzerfreundlichkeit
 
-Die Bedienung des Systems soll möglichst unkompliziert erfolgen, sodass Bedienungsfehler weitestgehend ausgeschlossen werden können. Für eine simple und selbsterklärende Bedienung soll daher ein Touchscreen verwendet werden. Sofern zusätzliche Schalter notwendig sind, sollten diese beschriftet sein. Um eine einfache Inbetriebnahme zu gewährleisten, sollte es an nur eine Spannungsversorgung von `230 V~` angeschlossen werden müssen. Um auch den Betrieb so simpel wie möglich zu halten, sollte für einen Rollenwechsel kein Werkzeug benötigt werden. 
+Die Bedienung des Systems soll möglichst unkompliziert erfolgen, sodass Bedienungsfehler weitestgehend ausgeschlossen werden können. Für eine simple und selbsterklärende Bedienung soll daher eine grafische Benutzeroberfläche implementiert werden. Sofern zusätzliche Schalter notwendig sind, sollten diese beschriftet sein. Um eine einfache Inbetriebnahme zu gewährleisten, sollte es an nur eine Spannungsversorgung von `230 V~` angeschlossen werden müssen. Um auch den Betrieb so simpel wie möglich zu halten, sollte für einen Rollenwechsel kein Werkzeug benötigt werden. 
 
 ### Sonstiges
 
@@ -47,7 +47,7 @@ Nachfolgend werden die oben definierten Anforderungen der Übersicht halber tabe
 | 050 | Sicherheit | Netzschalter zum Trennen des Systems vom `230 V~`-Netz | F | - |
 | 060 | Sicherheit | Isolation/Schutz heißer Bauteile | F | - | 
 | 070 | Sicherheit | Kennzeichnung heißer Bauteile | F | Warnzeichen W017 |
-| 080 | Nutzerfreundlichkeit | Touchscreen-Bedienung | W | - |
+| 080 | Nutzerfreundlichkeit | Grafische Benutzeroberfläche | W | - |
 | 090 | Nutzerfreundlichkeit | Beschriftete Schalter/Schaltflächen | W | - |
 | 100 | Nutzerfreundlichkeit | Betrieb über eine einzige Spannungsversorgung | W | 1x `230 V~` Kaltgerätestecker |
 | 110 | Nutzerfreundlichkeit | Werkzeugfreier Rollenwechsel | W | - |
