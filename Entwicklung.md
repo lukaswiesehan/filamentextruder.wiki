@@ -242,3 +242,42 @@ Damit ergeben sich die nachfolgend dargestellten Seiten.
 ![Benutzeroberfläche](hmi_pages.png)
 
 ### Anbindung an den Arduino
+
+Die Einbindung in die Steuerung auf dem Arduino erfolgt mithilfe der
+[`Nextion.h`](https://github.com/itead/ITEADLIB_Arduino_Nextion)-Bibliothek. So können für Buttons und Textfelder
+Objekte im Arduino-Projekt erstellt werden, die mithilfe der Seiten- und Objekt-ID aus dem Nextion Editor 
+eindeutig mit dem dazugehörigen Objekt verknüpft werden können. Damit das Display bestimmte Touch-Events registriert,
+müssen Button-Objekte an die `nexListenList` übergeben werden. Zur Einbindung eines Buttons muss zudem eine
+Callback-Funktion definiert werden, die aufgerufen wird, sobald das Display einen Druck auf das Objekt an den 
+Arduino meldet.
+
+###### Beispielhafte Einbindung eines Buttons
+```c++
+#include "Nextion.h"
+
+NexButton bHeatUp(1, 3, "bHeatUp");
+
+NexTouch *nexListenList[] = {
+  &bHeatUp
+}
+
+void bHeatup_callback() {
+  Serial.print("currentState = heatup");
+}
+
+void setup() {
+  Serial.begin(9600);
+  nexInit();
+  bHeatUp.attachPop(bHeatup_callback);
+}
+
+void loop() {
+  nexLoop(nexListenList);
+}
+``` 
+
+Nach diesem Schema wurden in [`filamentextruder.ino`](https://github.com/lukaswiesehan/filamentextruder/blob/master/arduino/filamentextruder/filamentextruder.ino)
+alle Elemente der Bedienoberfläche eingebunden. Um einen Button oder Text ein- bzw. ausblenden zu können, muss
+die Nextion-Bibliothek ein wenig modifiziert werden. Die Änderungen, die an der Bibliothek vorgenommen wurden,
+sind in der [`README.md`](https://github.com/lukaswiesehan/filamentextruder/tree/master/arduino/filamentextruder)
+des Arduino-Projekts festgehalten.
