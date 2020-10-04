@@ -7,7 +7,7 @@
     2.4. [Komponentenauswahl](https://github.com/lukaswiesehan/filamentextruder/wiki/Konzeption#komponentenauswahl)
 3. [Entwicklung](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung)  
     3.1. [Temperaturregelung](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#temperaturregelung)  
-    3.2 [Einfülltrichter](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#einfülltrichter)  
+    3.2. [Einfülltrichter](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#einfülltrichter)  
     3.3. [Wicklung](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#wicklungsmechanismus)  
     3.4. [Finite State Machine](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#finite-state-machine)  
     3.5. [HMI](https://github.com/lukaswiesehan/filamentextruder/wiki/Entwicklung#hmi)  
