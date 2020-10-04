@@ -140,6 +140,40 @@ Aufgrund der Trägheit des Systems kann die Regelung keine hohe Dynamik erreiche
 
 ## Wicklungsmechanismus
 
+Für den Wicklungsmechanismus stehen zwei Schrittmotoren zur Verfügung, die über entsprechende Treiber angesteuert
+werden können. Einer der Motoren wird als Wicklungsmotor eingesetzt, auf dessen Welle die Filament-Spule montiert
+wird. Der zweite Motor dient als Führungsmotor und ist damit für die Positionierung des extrudierten Filaments
+auf der Breite der Spule verantwortlich.
+
+### Aufnahme der Spule
+
+Damit der Wicklungsmotor die Spule direkt antreiben kann, muss diese auf der Welle des Schrittmotors fixiert werden.
+Eine einfache Methode, dabei auch variierende Spulen-Innendurchmesser zu berücksichtigen, ist eine konische Aufnahme
+der Spule. Auf die Motorwelle wird eine Gewindestange montiert, die auf der gegenüberliegenden Seite gelagert ist.
+Auf diese Gewindestange können nun zwei Kegel aufgeschraubt werden, in denen je eine entsprechende Mutter verklebt ist.
+Mithilfe dieser beiden Kegel lässt sich die Spule nun einspannen, wobei sie automatisch konzentrisch ausgerichtet wird.
+
+###### Aufnahmeprinzip
+![Spulenaufnahme](spulenaufnahme.png)
+
+### Führung des Filaments
+
+Um das Filament auf der Breite der Spule zu führen, bietet sich ebenfalls die Verwendung einer Gewindestange an.
+Das Filament wird durch einen Positionierer geführt, der mit einer Mutter verklebt ist. Durch die Konstruktion
+einer Führungsschiene wird verhindert, dass sich der Positionierer dreht. Die Wahl der Gewindegröße zu M12 führt dazu, 
+dass die Geschwindigkeiten der beiden Motoren zu jedem Zeitpunkt gleich sind. Das liegt daran, dass die Steigung des 
+Gewindes von 1,75 mm der Filamentbreite entspricht. So muss der Führungsmotor genau eine Umdrehung machen, um das 
+Filament zu versetzen, während die Spule ebenfalls genau eine Umdrehung macht. Der Positionierer wird zudem so
+konstruiert, dass er auch zur Referenzierung des Führungsmotors genutzt werden kann, indem er einen optischen Endschalter
+auslöst. Weiterhin wird in die Konstruktion dieses Systems ein Lüfter eingebaut, der das Filament nach der Extrusion
+abkühlt.
+
+###### Führungssystem
+![Filamentführung](filamentfuehrung.png)
+
+Der Positionierer wurde nach ersten Tests um eine weitere Führungsöse ergänzt, da sich gezeigt hat, dass eine
+Niederhaltung des Filaments einige Zentimeter hinter der ersten Führungsöse das Wicklungsbild erheblich verbessert.
+
 ## Finite State Machine
 
 Eine einfache Möglichkeit, steuerungstechnische Abläufe zu implementieren, ist eine sog. [Finite State Maschine (Zustandsautomat)](https://de.wikipedia.org/wiki/Endlicher_Automat). Da das Extruder-System einem festgelegten Prozess-Ablauf folgt, um seiner Funktion gerecht zu werden, bietet sich eine grobe Anlehnung der FSM an diesen Ablauf an:
