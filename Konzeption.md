@@ -105,3 +105,5 @@ Aus der soeben beschriebenen Komponentenauswahl ergibt sich folgende initiale St
 | 1x | [Kaltegeräte-Anschlusskabel](https://www.conrad.de/de/p/hawa-1008230-kaltgeraete-anschlusskabel-schwarz-2-00-m-621535.html) | 4,86€ |
 
 Die Kosten dieser Auswahl an Komponenten summieren sich auf **576,11€**
+
+*Hinweis: Es handelt sich um eine initiale Stückliste. Während der Entwicklung ergaben sich einige Änderungen - die finale Stückliste findet sich auf der Startseite des Repos.*
